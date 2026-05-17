@@ -1,0 +1,76 @@
+# PlatformIO
+.pio/
+.project/
+.vscode/.pioinit/
+build/
+
+# Compiled objects
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.sym
+*.lss
+*.eep
+*.srec
+*.dmp
+*.slo
+*.lo
+*.a
+*.lai
+*.so
+*.d
+*.gcno
+*.gcda
+*.gcov
+*.dep
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Arduino IDE
+*.ino.bin
+*.ino.elf
+*.ino.map
+*.ino.partitions.bin
+
+# ESP32 specific
+spiffs.bin
+littlefs.bin
+bootloader.bin
+partitions.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data files (optional: 如果config包含敏感信息)
+# data/config.json

@@ -1,0 +1,8 @@
+{
+  "wifi_ssid": "你的WiFi名称",
+  "wifi_password": "你的WiFi密码",
+  "asr_api_key": "百度语音识别API Key",
+  "tts_api_key": "百度语音合成API Key",
+  "hermes_api_key": "Hermes Agent API Key (可选)",
+  "hermes_api_url": "http://你的电脑IP:8080/hermes"
+}
